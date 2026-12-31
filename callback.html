@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Social Scheduler login</title>
+</head>
+<body>
+<p>Returning to the scheduler on this computer.</p>
+<script>
+// Hands the Facebook login result to the scheduler running on this same PC. Nothing is stored here.
+location.replace("http://localhost:8765/" + location.search);
+</script>
+</body>
+</html>
